@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>El Panero | Cochabamba</title>
   <meta name="description" content="El Panero, panadería en la calle Mariano Melgarejo 1664, Cochabamba. Pan del día, masitas y café. Lunes a sábado de 7:00 a 19:30. Domingo de 8:00 a 13:00. Teléfono 65368888.">
-  <meta name="theme-color" content="#1c1410">
+  <meta name="theme-color" content="#f4e6c8">
   <link rel="canonical" href="https://ismadavidaa.github.io/el-panero/">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <meta property="og:title" content="El Panero | Cochabamba">
@@ -16,7 +16,7 @@
   <meta property="og:image" content="https://ismadavidaa.github.io/el-panero/assets/local.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Fraunces:ital,opsz,wght@0,9..144,560;0,9..144,700;1,9..144,560&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">
   {
@@ -87,11 +87,9 @@
 
   <main id="contenido">
     <section class="hero" id="inicio">
-      <img class="hero-photo" src="assets/hero.jpg" alt="Terraza de El Panero, con el mural y las sombrillas">
-      <div class="hero-shade" aria-hidden="true"></div>
       <div class="wrap hero-grid">
-        <div>
-          <p class="eyebrow">Mariano Melgarejo · Cochabamba</p>
+        <div class="hero-copy">
+          <p class="eyebrow">Mariano Melgarejo 1664</p>
           <h1>La hora del pan, en la terraza del mural.</h1>
           <p class="lead">Panadería en la calle Mariano Melgarejo 1664. En el muro se lee El Panero. Adentro, el pan sale en el día. Para encargar, llama antes de pasar.</p>
           <ul class="facts">
@@ -99,10 +97,11 @@
             <li><strong>Pan del día</strong><span>en el mostrador</span></li>
             <li><strong>Domingo</strong><span>hasta la 1</span></li>
           </ul>
+          <a class="btn btn-crust" href="tel:+59165368888">Llamar al 65368888</a>
         </div>
-        <aside class="board" aria-label="Horario de hoy">
+        <aside class="slate" aria-label="Horario de hoy">
+          <p class="slate-kicker">Hoy en el horno</p>
           <p class="board-status" data-status>Consultando el horario…</p>
-          <h2>Hoy en el horno.</h2>
           <ul class="hours">
             <li data-days="1,2,3,4,5,6">
               <span>Lunes a sábado</span>
@@ -114,9 +113,12 @@
             </li>
           </ul>
           <p class="board-note">El domingo atiende solo por la mañana. El horario es el de la ficha de Google.</p>
-          <a class="btn btn-crust" href="tel:+59165368888">Llamar al 65368888</a>
         </aside>
       </div>
+      <figure class="window wrap">
+        <img src="assets/hero.jpg" alt="Terraza de El Panero, con el mural y las sombrillas">
+        <figcaption>Terraza del local, con el mural. Foto de la ficha pública de Google.</figcaption>
+      </figure>
     </section>
 
     <section id="local">
@@ -128,17 +130,17 @@
           </div>
           <p>Esta foto sí es de la panadería: sale de la ficha pública de Google. En la puerta de vidrio está el nombre.</p>
         </div>
-        <article class="facade">
+        <figure class="shop">
           <img src="assets/local.jpg" alt="Mostrador de El Panero, con estantes de pan y el nombre en la puerta">
-          <div class="facade-copy">
-            <h3>Mariano Melgarejo 1664</h3>
-            <p>En su ficha comercial lo ubican a media cuadra de la avenida General Galindo, frente al Colegio Poveda. El código del lugar es JVF4+XJ.</p>
-          </div>
-        </article>
+          <figcaption>
+            <strong>Mariano Melgarejo 1664</strong>
+            <span>En su ficha comercial lo ubican a media cuadra de la avenida General Galindo, frente al Colegio Poveda. El código del lugar es JVF4+XJ.</span>
+          </figcaption>
+        </figure>
       </div>
     </section>
 
-    <section class="services" id="mostrador">
+    <section class="shelf" id="mostrador">
       <div class="wrap">
         <div class="section-head">
           <div>
@@ -147,26 +149,20 @@
           </div>
           <p>No publican una carta de precios. Esto es lo que se ve en las fotos del local y lo que repiten las reseñas.</p>
         </div>
-        <div class="cards">
-          <article class="card">
+        <div class="goods">
+          <article>
             <img src="assets/panes.jpg" alt="Panes dorados de El Panero">
-            <div class="card-copy">
-              <h3>Pan del día</h3>
-              <p>En su ficha hablan de pan artesanal horneado en el día. Las reseñas nombran las marraquetas entre lo que más piden.</p>
-            </div>
+            <h3>Pan del día</h3>
+            <p>En su ficha hablan de pan artesanal horneado en el día. Las reseñas nombran las marraquetas entre lo que más piden.</p>
           </article>
-          <article class="card">
+          <article>
             <img src="assets/masas.jpg" alt="Medialunas en el mostrador de El Panero">
-            <div class="card-copy">
-              <h3>Masas</h3>
-              <p>En el mostrador hay medialunas, y las opiniones hablan de masitas y de queque. Lo que haya esa mañana se ve en la vitrina.</p>
-            </div>
+            <h3>Masas</h3>
+            <p>En el mostrador hay medialunas, y las opiniones hablan de masitas y de queque. Lo que haya esa mañana se ve en la vitrina.</p>
           </article>
-          <article class="card card-plain">
-            <div class="card-copy">
-              <h3>Café y terraza</h3>
-              <p>Las reseñas lo tratan también como cafetería. La terraza, con mesas y el mural, está en las fotos de la ficha. El pedido se confirma por teléfono.</p>
-            </div>
+          <article class="goods-note">
+            <h3>Café y terraza</h3>
+            <p>Las reseñas lo tratan también como cafetería. La terraza, con mesas y el mural, está en las fotos de la ficha. El pedido se confirma por teléfono.</p>
           </article>
         </div>
       </div>
